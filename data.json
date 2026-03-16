@@ -1,0 +1,11 @@
+{
+    "unit_name": "Unit_Alpha_01",
+    "status": "Printing",
+    "nozzle_temp": 218.4,
+    "progress": 72.5,
+    "layers": {
+        "current": 326,
+        "total": 450
+    },
+    "model_file": "https://modelviewer.dev/shared-assets/models/glTF-Sample-Assets/Models/DamagedHelmet/glTF-Binary/DamagedHelmet.glb"
+}

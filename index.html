@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial 3D Monitoring Dashboard</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+</head>
+<body>
+
+    <div class="dashboard">
+        <div class="viewport-section">
+            <model-viewer 
+                id="printer-model"
+                src="./assets/Assault_Rifle.glb" alt="3D Industrial Part"
+                auto-rotate 
+                camera-controls
+                shadow-intensity="1"
+                ar
+                loading="eager" style="width: 100%; height: 500px; display: block;">
+            </model-viewer>
+        </div>
+
+        <div class="info-section">
+            <div>
+                <span class="status-badge" id="status-text">SYSTEM ACTIVE</span>
+                <h2 class="unit-title">Unit_Alpha_01</h2>
+            </div>
+
+            <div class="card">
+                <h4>Nozzle Temperature</h4>
+                <p id="temp-display">0.0°C</p>
+            </div>
+
+            <div class="card">
+                <h4>Print Progress</h4>
+                <div class="progress-container">
+                    <div id="progress-fill">0%</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Current Layer</h4>
+                <p id="layer-display">0 / 450</p>
+            </div>
+
+            <div class="controls">
+                <button class="btn-pause" onclick="console.log('Pause clicked')">PAUSE</button>
+                <button class="btn-stop" onclick="alert('EMERGENCY STOP ACTIVATED')">EMERGENCY</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

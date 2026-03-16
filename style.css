@@ -1,0 +1,122 @@
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --accent-color: #00e5ff;
+    --danger: #ff4d4d;
+    --success: #2e7d32;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.dashboard {
+    width: 90%;
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 20px;
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid #333;
+}
+
+.viewport-section {
+    background: #adabab;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #444;
+    position: relative;
+}
+
+model-viewer {
+    width: 100%;
+    height: 500px;
+}
+
+.label-3d {
+    position: absolute; 
+    top: 10px; 
+    left: 10px; 
+    font-size: 0.7rem; 
+    color: #666;
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.status-badge {
+    background: var(--success);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    display: inline-block;
+}
+
+.unit-title {
+    margin: 10px 0;
+}
+
+.card {
+    background: #252525;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color);
+}
+
+.card h4 { margin: 0; color: #888; font-size: 0.8rem; text-transform: uppercase; }
+.card p { margin: 5px 0 0; font-size: 1.5rem; font-weight: bold; font-family: monospace; }
+
+.progress-container {
+    background: #444;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#progress-fill {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    height: 100%;
+    width: 0%;
+    transition: width 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: black;
+    font-weight: bold;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: auto;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-stop { background: var(--danger); color: white; }
+.btn-pause { background: #ffb300; color: black; }
+button:hover { opacity: 0.8; transform: translateY(-2px); }

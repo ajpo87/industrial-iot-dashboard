@@ -1,0 +1,31 @@
+# Industrial IoT Digital Twin Dashboard
+
+## 3D Printing Real-Time Monitoring System
+
+This project is a technical prototype developed to demonstrate the integration of Web Technologies, Industrial Robotics, and 3D Printing simulation. It features a "Digital Twin" that synchronizes virtual 3D visualization with simulated machine telemetry.
+
+## 🛠 Features & Requirements Fulfilled
+
+- **Web Programming -  Responsive dashboard built with HTML5, CSS3 (Grid/Flexbox), and Vanilla JavaScript.
+- **Programming Logic - Implementation of an asynchronous State Machine (`HEATING` -> `PRINTING` -> `COMPLETED`) to manage system lifecycles.
+- **3D Tech & Robotics - Real-time 3D construction visualization using `<model-viewer>`. The system uses a dynamic `clip-path` algorithm to simulate layer-by-layer additive manufacturing.
+- **Electronics Simulation:** Emulation of sensor jitter and thermal fluctuation to reflect real-world hardware behavior.
+- **English Proficiency - Full technical documentation and code commenting in English.
+
+## 🚀 How it Works
+
+The dashboard simulates a 3D printer's firmware:
+1. **Heating Phase:** The system ramps up the temperature to 215°C with simulated electronic noise.
+2. **Printing Phase:** Once stable, the 3D model begins to "grow" in the viewport, synchronized with the progress percentage and layer count.
+3. **Completion:** The system triggers a cooldown state and notifies the user.
+
+## 📂 Project Structure
+
+- `index.html`: UI Structure and 3D Viewport.
+- `style.css`: Industrial dark-theme styling and animations.
+- `script.js`: State machine logic and DOM manipulation.
+- `README.md`: Technical documentation.
+
+## 🔧 Setup
+Simply open `index.html` in a modern web browser. 
+*Note: To load local 3D assets or JSON data, using a local server (like VS Code Live Server) is recommended to avoid CORS policy restrictions.*
